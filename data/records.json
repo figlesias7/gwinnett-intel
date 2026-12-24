@@ -1,9 +1,9 @@
 {
-  "fetched_at": "2026-12-23T14:39:30Z",
+  "fetched_at": "2026-12-24T14:37:53Z",
   "source": "Georgia Public Notice + Gwinnett Ownership Data",
   "date_range": {
-    "from": "12/16/2026",
-    "to": "12/23/2026",
+    "from": "12/17/2026",
+    "to": "12/24/2026",
     "lookback_days": 7
   },
   "total": 0,
